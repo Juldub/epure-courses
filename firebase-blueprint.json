@@ -1,0 +1,58 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile information",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" }
+      },
+      "required": ["uid", "email"]
+    },
+    "ShoppingList": {
+      "title": "Shopping List",
+      "description": "A collaborative shopping list",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "createdBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "members": { "type": "array", "items": { "type": "string" } },
+        "archived": { "type": "boolean" }
+      },
+      "required": ["name", "createdBy", "createdAt", "members"]
+    },
+    "ShoppingItem": {
+      "title": "Shopping Item",
+      "description": "An item within a shopping list",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string" },
+        "listId": { "type": "string" },
+        "name": { "type": "string" },
+        "completed": { "type": "boolean" },
+        "addedBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["listId", "name", "completed", "addedBy", "createdAt"]
+    }
+  },
+  "firestore": {
+    "users": {
+      "schema": "User",
+      "description": "User profiles"
+    },
+    "lists": {
+      "schema": "ShoppingList",
+      "description": "Shopping lists"
+    },
+    "lists/{listId}/items": {
+      "schema": "ShoppingItem",
+      "description": "Items in a specific list"
+    }
+  }
+}
