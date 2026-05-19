@@ -83,7 +83,7 @@ export const ListDetailView: React.FC<ListDetailViewProps> = ({ listId, onBack }
 
   return (
     <div className="flex flex-col h-screen max-w-2xl mx-auto">
-      <header className="h-20 px-8 flex items-center justify-between bg-white/80 backdrop-blur-md sticky top-0 z-10 border-b border-apple-light-gray/20">
+      <header className="h-20 px-8 flex items-center justify-between bg-apple-card/80 backdrop-blur-md sticky top-0 z-10 border-b border-apple-light-gray/20">
         <div className="flex items-center gap-4">
           <Button 
             variant="ghost" 
@@ -113,7 +113,7 @@ export const ListDetailView: React.FC<ListDetailViewProps> = ({ listId, onBack }
               <UserPlus size={20} />
             </Button>
           </DialogTrigger>
-          <DialogContent className="rounded-3xl border-none shadow-2xl p-6 bg-white sm:max-w-md">
+          <DialogContent className="rounded-3xl border-none shadow-2xl p-6 bg-apple-card sm:max-w-md">
             <DialogHeader>
               <DialogTitle className="text-2xl font-bold">Partager la liste</DialogTitle>
             </DialogHeader>
@@ -174,7 +174,7 @@ export const ListDetailView: React.FC<ListDetailViewProps> = ({ listId, onBack }
                 initial={{ opacity: 0, x: -10 }}
                 animate={{ opacity: 1, x: 0 }}
                 exit={{ opacity: 0, x: 20 }}
-                className={`group flex items-center gap-4 bg-white p-5 rounded-2xl shadow-sm border border-apple-light-gray/10 transition-all ${item.completed ? 'opacity-60' : ''}`}
+                className={`group flex items-center gap-4 bg-apple-card p-5 rounded-2xl shadow-sm border border-apple-light-gray/10 transition-all ${item.completed ? 'opacity-60' : ''}`}
               >
                 <div 
                   className={`w-6 h-6 rounded-full border-2 flex-shrink-0 flex items-center justify-center transition-all cursor-pointer ${item.completed ? 'bg-apple-blue border-apple-blue' : 'border-apple-light-gray'}`}
@@ -197,7 +197,7 @@ export const ListDetailView: React.FC<ListDetailViewProps> = ({ listId, onBack }
           
           {items.length === 0 && (
             <div className="text-center py-20 px-10">
-              <div className="w-16 h-16 bg-white rounded-full flex items-center justify-center mx-auto mb-4 text-apple-light-gray/30 shadow-sm">
+              <div className="w-16 h-16 bg-apple-card rounded-full flex items-center justify-center mx-auto mb-4 text-apple-light-gray/30 shadow-sm">
                 <Plus size={32} />
               </div>
               <p className="text-apple-gray font-medium">Votre liste est vide</p>
@@ -206,14 +206,14 @@ export const ListDetailView: React.FC<ListDetailViewProps> = ({ listId, onBack }
         </div>
       </div>
 
-      <div className="p-8 bg-white/40 backdrop-blur-lg border-t border-apple-light-gray/20 fixed bottom-0 left-0 right-0 z-20">
+      <div className="p-8 bg-apple-card/40 backdrop-blur-lg border-t border-apple-light-gray/20 fixed bottom-0 left-0 right-0 z-20">
         <form onSubmit={handleAddItem} className="max-w-2xl mx-auto relative group">
           <input
             type="text"
             placeholder="Ajouter un article..."
             value={newItemName}
             onChange={(e) => setNewItemName(e.target.value)}
-            className="w-full bg-white border border-apple-light-gray/50 py-4 px-6 pr-16 rounded-2xl text-lg focus:outline-none focus:ring-4 focus:ring-apple-blue/10 transition-all shadow-inner placeholder:text-apple-gray/50"
+            className="w-full bg-apple-card/70 border border-apple-light-gray/50 py-4 px-6 pr-16 rounded-2xl text-lg focus:outline-none focus:ring-4 focus:ring-apple-blue/10 transition-all shadow-inner placeholder:text-apple-gray/50"
           />
           <button 
             type="submit"

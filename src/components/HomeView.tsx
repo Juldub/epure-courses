@@ -88,7 +88,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectList, view, setView 
             variant="ghost" 
             size="icon"
             onClick={() => setView(view === 'home' ? 'history' : 'home')}
-            className={`rounded-full h-10 w-10 transition-colors ${view === 'history' ? 'bg-apple-blue text-white hover:bg-apple-blue/90' : 'bg-white hover:bg-white/80 shadow-sm border border-apple-light-gray/20'}`}
+            className={`rounded-full h-10 w-10 transition-colors ${view === 'history' ? 'bg-apple-blue text-white hover:bg-apple-blue/90' : 'bg-apple-card hover:bg-apple-card/80 shadow-sm border border-apple-light-gray/20'}`}
           >
             {view === 'home' ? <Clock size={18} /> : <ListIcon size={18} />}
           </Button>
@@ -117,7 +117,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectList, view, setView 
               initial={{ opacity: 0, scale: 0.95 }}
               animate={{ opacity: 1, scale: 1 }}
               onSubmit={handleCreateList} 
-              className="bg-white p-6 rounded-2xl shadow-sm border border-apple-light-gray"
+              className="bg-apple-card p-6 rounded-2xl shadow-sm border border-apple-light-gray"
             >
               <Input
                 autoFocus
@@ -160,7 +160,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectList, view, setView 
               >
                 <Card 
                   onClick={() => onSelectList(list.id)}
-                  className="p-4 rounded-2xl border border-apple-light-gray/20 bg-white shadow-sm hover:shadow-md transition-all cursor-pointer group flex items-center justify-between"
+                  className="p-4 rounded-2xl border border-apple-light-gray/20 bg-apple-card shadow-sm hover:shadow-md transition-all cursor-pointer group flex items-center justify-between"
                 >
                   <div className="flex items-center gap-4">
                     <div className="w-10 h-10 bg-apple-background rounded-xl flex items-center justify-center text-apple-gray group-hover:bg-apple-blue/10 group-hover:text-apple-blue transition-colors">
@@ -200,7 +200,7 @@ export const HomeView: React.FC<HomeViewProps> = ({ onSelectList, view, setView 
             ))
           ) : (
             <div className="text-center py-20">
-              <div className="w-20 h-20 bg-white rounded-full flex items-center justify-center mx-auto mb-4 text-slate-200">
+              <div className="w-20 h-20 bg-apple-card rounded-full flex items-center justify-center mx-auto mb-4 text-slate-200">
                 <ShoppingCart size={40} className="stroke-[1.5]" />
               </div>
               <p className="text-slate-400 font-medium">Aucune liste pour le moment</p>

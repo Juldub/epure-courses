@@ -13,7 +13,7 @@ export const LoginView: React.FC = () => {
         animate={{ opacity: 1, scale: 1 }}
         transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
       >
-        <Card className="w-full max-w-sm border-none shadow-2xl rounded-[2.5rem] overflow-hidden bg-white">
+        <Card className="w-full max-w-sm border-none shadow-2xl rounded-[2.5rem] overflow-hidden bg-apple-card">
           <CardHeader className="text-center pt-12 pb-8">
             <div className="mx-auto w-20 h-20 bg-apple-blue rounded-[1.5rem] flex items-center justify-center mb-8 shadow-xl shadow-apple-blue/20">
               <ShoppingCart className="text-white w-10 h-10" strokeWidth={2.5} />
@@ -28,7 +28,7 @@ export const LoginView: React.FC = () => {
           <CardContent className="pb-14 pt-4 px-10">
             <Button 
               onClick={signInWithGoogle}
-              className="w-full h-16 rounded-[1.25rem] bg-apple-text hover:opacity-90 text-white font-bold text-lg transition-all active:scale-95 shadow-lg shadow-black/10"
+              className="w-full h-16 rounded-[1.25rem] bg-apple-blue hover:opacity-90 text-white font-bold text-lg transition-all active:scale-95 shadow-lg shadow-black/10"
             >
               Continuer avec Google
             </Button>
